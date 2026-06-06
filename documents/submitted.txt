@@ -1,0 +1,1 @@
+Artificial intelligence is a branch of computer science that creates systems capable of learning and decision making. String matching algorithms help compare text efficiently. Students should understand algorithms deeply. Academic integrity is important because it encourages original thinking and honest work. This project uses KMP and Rabin Karp for text comparison.
